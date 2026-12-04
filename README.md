@@ -5,7 +5,7 @@ Repository ini berisi hasil pengerjaan **UAS Actual Basis Data, Kelas C (4 Desem
 | | |
 |---|---|
 | **Nama** | Faishal Alfikri Syafdani |
-| **NIM** | `................` *(isi sebelum dikumpulkan)* |
+| **NIM** | 1251420060 |
 | **Program Studi** | Teknik Informatika, UIN Syarif Hidayatullah Jakarta |
 | **Dosen** | p. Broer |
 | **Workspace / Schema APEX** | `ID_B633_SQL_S04` |
